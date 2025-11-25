@@ -1,0 +1,16 @@
+[project]
+name = "hello-flask"
+version = "1.0.0"
+description = "A minimal Flask Hello World packaged with Nix"
+authors = [{ name = "Ben" }]
+requires-python = ">=3.10"
+dependencies = [
+    "flask",
+]
+
+[project.scripts]
+hello-flask = "website:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
